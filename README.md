@@ -1,0 +1,55 @@
+# Hi, I'm Jay Kgope 👋
+
+**AI automation builder from Gauteng, South Africa.** I build working products with AI coding tools (Claude Code), n8n and modern web stacks, and I ship them to real users.
+
+- 🔧 **What I do:** automate repetitive work, connect APIs, and build web apps with AI features
+- 🚀 **What I've shipped:** a live tender search engine that updates itself every day, and a full-stack coaching app running in production
+- 🎯 **Looking for:** junior roles in AI automation, workflow automation (n8n / Make / Power Automate) or web development, plus freelance automation projects
+- 📫 **Contact:** jobkgope1@gmail.com
+
+---
+
+## ⭐ Projects
+
+### [TenderFind SA](https://github.com/jaykgope1-gif/tenderfind-sa) · [live site](https://tenderfind.co.za/)
+A mobile-first search engine for every open South African government tender, explained in plain English.
+
+- Pulls new tenders every morning from National Treasury's eTenders open-data API
+- Reads the tender PDFs to pick out briefing sessions, CIDB grades and the documents bidders must submit
+- Builds and checks the whole static site before publishing, so a broken build never goes live
+- Runs on a schedule with **GitHub Actions**, started by an **n8n** workflow that logs results and retries
+- Costs nothing to host (GitHub Pages)
+
+`JavaScript` `Node.js` `REST APIs` `PDF data extraction` `GitHub Actions` `n8n` `HTML/CSS`
+
+### CoachOS · [live beta](https://coachos-etazs.ondigitalocean.app)
+A full-stack web app for fitness coaches: client programs, weekly check-ins and progress tracking, with AI drafting the repetitive parts for the coach to review.
+
+- AI program builder, AI check-in summaries and suggested WhatsApp replies
+- Coach accounts with invite-only sign-up, an admin panel and an activity log
+- Database migrations, automated tests (including data-isolation tests), Docker build
+- Deployed on DigitalOcean with a managed MySQL database, daily backups and uptime alerts
+
+`TypeScript` `React` `tRPC` `Express` `Drizzle ORM` `MySQL` `Docker` `Vitest` `LLM APIs`
+
+### MiroFish Reaction Tests
+Python tooling that runs "reaction tests": a simulated audience of AI agents reacts to an ad or offer, then every simulated member is interviewed, so a business can spot objections before it spends money. Built on the open-source [MiroFish](https://github.com/666ghj/MiroFish) engine.
+
+`Python` `LLM APIs` `multi-agent simulation`
+
+---
+
+## 🧰 Tools I use
+
+**Automation:** n8n · Make · GitHub Actions
+**Code:** JavaScript · TypeScript · Python · HTML/CSS · SQL
+**Web:** React · Node.js · Express · tRPC
+**Data & hosting:** MySQL · Drizzle ORM · Docker · DigitalOcean · GitHub Pages
+**AI:** Claude Code · LLM APIs · AI agents
+
+---
+
+## How I work
+- I build with AI coding tools and I check what they produce: tests, build checks and a real user's view before anything ships.
+- Plain-English documentation, so anyone can run what I build.
+- Privacy first: no personal data in code or AI tools (POPIA).
