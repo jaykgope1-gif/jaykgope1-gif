@@ -1,8 +1,8 @@
 # Hi, I'm Jay Kgope 👋
 
-**AI automation builder from Gauteng, South Africa.** I build working products with AI coding tools (Claude Code), n8n and modern web stacks, and I ship them to real users.
+**AI automation developer from Gauteng, South Africa.** I find work that wastes people's time, design a system that does it automatically, and ship it to real users.
 
-- 🔧 **What I do:** automate repetitive work, connect APIs, and build web apps with AI features
+- 🔧 **What I do:** map a business process, design the automation, connect the APIs, build the web app around it, test it and keep it running
 - 🚀 **What I've shipped:** a live tender search engine that updates itself every day, and a full-stack coaching app running in production
 - 🎯 **Looking for:** junior roles in AI automation, workflow automation (n8n / Make / Power Automate) or web development, plus freelance automation projects
 - 📫 **Contact:** jobkgope1@gmail.com
@@ -50,6 +50,8 @@ Python tooling that runs "reaction tests": a simulated audience of AI agents rea
 ---
 
 ## How I work
-- I build with AI coding tools and I check what they produce: tests, build checks and a real user's view before anything ships.
-- Plain-English documentation, so anyone can run what I build.
-- Privacy first: no personal data in code or AI tools (POPIA).
+- **I own the whole thing:** I talk to the users, decide what to build, design how it works, build it, deploy it and fix it when it breaks.
+- **Nothing ships unchecked:** automated tests, a build check that blocks a broken release, and a test from a real user's point of view.
+- **I build for reliability:** scheduled jobs with retries and logging, uptime alerts, daily database backups with a tested restore.
+- **Plain-English documentation,** so anyone can run what I build.
+- **Privacy first:** no personal data in code or AI tools (POPIA).
