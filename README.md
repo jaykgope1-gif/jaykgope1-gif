@@ -22,7 +22,7 @@ A mobile-first search engine for every open South African government tender, exp
 
 `JavaScript` `Node.js` `REST APIs` `PDF data extraction` `GitHub Actions` `n8n` `HTML/CSS`
 
-### CoachOS · [live beta](https://coachos-etazs.ondigitalocean.app)
+### [CoachOS](https://github.com/jaykgope1-gif/coachosai) · [live beta](https://coachos-etazs.ondigitalocean.app)
 A full-stack web app for fitness coaches: client programs, weekly check-ins and progress tracking, with AI drafting the repetitive parts for the coach to review.
 
 - AI program builder, AI check-in summaries and suggested WhatsApp replies
@@ -32,7 +32,7 @@ A full-stack web app for fitness coaches: client programs, weekly check-ins and 
 
 `TypeScript` `React` `tRPC` `Express` `Drizzle ORM` `MySQL` `Docker` `Vitest` `LLM APIs`
 
-### MiroFish Reaction Tests
+### [MiroFish Reaction Tests](https://github.com/jaykgope1-gif/mirofish-runner)
 Python tooling that runs "reaction tests": a simulated audience of AI agents reacts to an ad or offer, then every simulated member is interviewed, so a business can spot objections before it spends money. Built on the open-source [MiroFish](https://github.com/666ghj/MiroFish) engine.
 
 `Python` `LLM APIs` `multi-agent simulation`
