@@ -3,13 +3,26 @@
 **AI automation developer from Gauteng, South Africa.** I find work that wastes people's time, design a system that does it automatically, and ship it to real users.
 
 - 🔧 **What I do:** map a business process, design the automation, connect the APIs, build the web app around it, test it and keep it running
-- 🚀 **What I've shipped:** a live tender search engine that updates itself every day, and a full-stack coaching app running in production
+- 🚀 **What I've shipped:** [Bandza](https://www.bandza.co.za), a live festival app; a tender search engine that updates itself every day; and a full-stack coaching app running in production
 - 🎯 **Looking for:** junior roles in AI automation, workflow automation (n8n / Make / Power Automate) or web development, plus freelance automation projects
 - 📫 **Contact:** jobkgope1@gmail.com
 
 ---
 
 ## ⭐ Projects
+
+### [Bandza](https://www.bandza.co.za) · [live demo](https://www.bandza.co.za/event/purple-skies)
+A live companion app for South African festivals and events. People scan a QR code at the gate, with no app to download, and get the whole event on their phone.
+
+- Live line-up with reminders, a live wall, rides and crew finder, live polls and a one-tap help line to event staff
+- Organiser console for alerts, polls, the line-up and help requests, plus an owner's desk with organiser invite codes
+- Four languages (English, Afrikaans, isiZulu and Setswana) and a low-data, offline-friendly mode
+- Live updates pushed to every phone, with web push reminders; load-tested with 2,000 phones open at once
+- Privacy policy, terms and automatic data clean-up (POPIA)
+
+`TypeScript` `Next.js` `React` `Tailwind CSS` `Prisma` `SQLite` `Server-sent events` `Web Push` `Railway`
+
+<sub>Bandza's code is private.</sub>
 
 ### [TenderFind SA](https://github.com/jaykgope1-gif/tenderfind-sa) · [live site](https://tenderfind.co.za/)
 A mobile-first search engine for every open South African government tender, explained in plain English.
@@ -43,8 +56,8 @@ Python tooling that runs "reaction tests": a simulated audience of AI agents rea
 
 **Automation:** n8n · Make · GitHub Actions
 **Code:** JavaScript · TypeScript · Python · HTML/CSS · SQL
-**Web:** React · Node.js · Express · tRPC
-**Data & hosting:** MySQL · Drizzle ORM · Docker · DigitalOcean · GitHub Pages
+**Web:** React · Next.js · Node.js · Express · tRPC · Tailwind CSS
+**Data & hosting:** MySQL · SQLite · Prisma · Drizzle ORM · Docker · DigitalOcean · Railway · GitHub Pages
 **AI:** Claude Code · LLM APIs · AI agents
 
 ---
